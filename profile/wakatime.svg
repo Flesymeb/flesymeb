@@ -148,7 +148,7 @@
             data-testid="lang-progress"
             x="180.687"
             y="0"
-            width="94.62799999999999"
+            width="94.464"
             height="8"
             fill="#083fa1"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="275.315"
+            x="275.151"
             y="0"
-            width="50.143"
+            width="50.717"
             height="8"
             fill="#858585"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="325.45799999999997"
+            x="325.868"
             y="0"
-            width="34.317"
+            width="34.275999999999996"
             height="8"
             fill="#858585"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="359.775"
+            x="360.144"
             y="0"
-            width="26.486"
+            width="26.445"
             height="8"
             fill="#292929"
           />
@@ -186,7 +186,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="386.26099999999997"
+            x="386.589"
             y="0"
             width="24.805"
             height="8"
@@ -197,7 +197,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python - 990 hrs 6 mins
+        Python - 992 hrs 5 mins
       </text>
     </g>
   
@@ -211,7 +211,7 @@
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 274 hrs 47 mins
+        Other - 278 hrs 21 mins
       </text>
     </g>
   
@@ -232,7 +232,7 @@
     <g transform="translate(202.5, 75)">
       <circle cx="5" cy="6" r="5" fill="#3D6117" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TeX - 135 hrs 52 mins
+        TeX - 136 hrs 9 mins
       </text>
     </g>
   
